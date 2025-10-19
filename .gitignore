@@ -1,0 +1,94 @@
+# Environment files
+.env
+.env.backup
+.env.production
+.env.local
+.env.testing
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# PHP specific
+.php_cs.cache
+.phpunit.result.cache
+composer.phar
+
+# Laravel specific
+/bootstrap/compiled.php
+/app/storage/
+/storage/*.key
+/storage/dcc-data/
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/storage/app/public/*
+/storage/debugbar/
+
+# Public directories (generated)
+/public/css
+/public/js
+/public/hot
+/public/storage
+/public/vendor
+/public/mix-manifest.json
+
+# Node.js
+/node_modules
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+*.hot
+
+# Bagisto specific
+/lang/vendor
+/packages/Webkul/*/src/Resources/lang/vendor
+/storage/app/public/product/*
+/storage/app/public/category/*
+/storage/app/public/customer/*
+/storage/app/public/velocity/*
+
+# Development tools
+/vendor
+Homestead.json
+Homestead.yaml
+.vagrant/
+/stubs
+/data
+/docker-compose-collection
+/ignorables/*
+
+# Testing
+/test-results
+/playwright-report
+/coverage
+phpunit.xml
+.phpunit.result.cache
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+*.tmp
+*.temp
